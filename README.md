@@ -51,11 +51,11 @@ Provides a high-level overview of supply chain operations, sales performance, an
 
 **Dashboard Preview**
 
-![Supply Chain Performance Overview](Screenshots of the Supply Chain Analytics Dashboard/Supply Chain Performance Overview.png)
+![Supply Chain Performance Overview](Screenshots%20of%20the%20Supply%20chain%20analytics%20Dashboard/Supply%20Chain%20Performance%20Overview.png)
 
 ---
 
-### 2. Product Performance by Country Overview
+### 2. Products Performance by Country Overview
 
 Focuses on product performance, geographical order distribution, department-level sales, and shipping and payment preferences.
 
@@ -83,7 +83,7 @@ Focuses on product performance, geographical order distribution, department-leve
 
 **Dashboard Preview**
 
-![Product Performance & Country Overview](Screenshots of the Supply Chain Analytics Dashboard/Products Performance by Country Overview.png)
+![Product Performance & Country Overview](Screenshots%20of%20the%20Supply%20chain%20analytics%20Dashboard/Products%20Performance%20by%20Country%20Overview.pngg)
 
 ---
 
