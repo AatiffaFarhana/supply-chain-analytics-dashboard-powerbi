@@ -83,7 +83,7 @@ Focuses on product performance, geographical order distribution, department-leve
 
 **Dashboard Preview**
 
-![Product Performance & Country Overview](Screenshots%20of%20the%20Supply%20chain%20analytics%20Dashboard/Products%20Performance%20by%20Country%20Overview.pngg)
+![Product Performance & Country Overview](Screenshots%20of%20the%20Supply%20chain%20analytics%20Dashboard/Products%20Performance%20by%20Country%20Overview.png)
 
 ---
 
