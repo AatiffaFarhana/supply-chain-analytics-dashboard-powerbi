@@ -110,7 +110,7 @@ Focuses on product performance, geographical order distribution, department-leve
 ```text
 Supply-Chain-Analytics-PowerBI/
 │
-├── Screenshots/
+├── Screenshots of the Supply chain analytics Dashboard/
 │   ├── Supply Chain Performance Overview.png
 │   └── Products Performance by Country Overview.png
 │
